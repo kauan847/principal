@@ -1,5 +1,5 @@
-# principal
-redme principal
+
+
 # Olá, sou [kauan] 👋
 
 Sou um entusiasta de tecnologia, com interesse em programação, desenvolvimento de software e segurança da informação.
